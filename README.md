@@ -11,13 +11,14 @@
     <a href="https://github.com/yns0x?tab=stars">
       <img src="https://img.shields.io/github/stars/yns0x?label=Stars&style=flat&color=53b14f" alt="Stars" />
     </a>
-    <img src="https://img.shields.io/badge/Available%20for-Alternance%20Sept.%202026-53b14f?style=flat" alt="Available for Alternance" />
+    <img src="https://img.shields.io/badge/Recherche-Stage%20avril%E2%80%93juillet%202027-53b14f?style=flat" alt="Recherche un stage d'avril à juillet 2027" />
   </p>
 
   <p>
     <a href="mailto:younes.r.neche@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white" alt="Gmail" /></a>
     <a href="https://www.linkedin.com/in/younes-neche-868261346/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="https://yns.codes"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://yns0x.github.io"><img src="https://img.shields.io/badge/Tous_mes_projets-53b14f?style=flat&logo=github&logoColor=white" alt="Index de mes projets" /></a>
   </p>
 </div>
 
@@ -29,7 +30,7 @@
 name: Younes Neche
 age: 19 ans
 location: Île-de-France, France 🇫🇷
-study: BUT Informatique - IUT de Paris Rives de Seine (2025 - 2027)
+study: BUT Informatique - IUT de Paris Rives de Seine (2025 - 2028)
 looking_for: 🎯 Stage Software Engineering / DevOps - entre Avril et Juillet (8-10 semaines)
 focus: ["Backend Architecture (Java/Spring Boot)", "DevOps (Docker/Nginx/VPS)", "Algorithmes & structures de données"]
 currently_building: Plateforme afin de mieux réviser le PHP pour moi et mes amis
@@ -99,11 +100,15 @@ hobbies: ["Jeux de stratégie en équipe", "Montage vidéo", "pop music"]
 
 ## 📌 Projets à la une
 
-> 🎮 **Écosystème IUTdle** — App Discord (Python) + bot d'analyse de données de jeu, déployée sur un **VPS DigitalOcean** avec **Docker / Portainer / Nginx (reverse proxy + SSL)**. En production depuis 4 mois, incident critique résolu avec rollback Git.
->
-> 🌐 **Portfolio yns.codes** — Site vitrine mobile-first, DNS et mise en ligne configurés de A à Z.
->
-> 🎲 **Discord Gacha Bot** — Architecture back-end complète : économie virtuelle, inventaires, transactions multi-utilisateurs, tests Pytest, events temps réel via webhooks.
+| Projet | En bref | Stack |
+|---|---|---|
+| 🎮 [**IUTdle**](https://github.com/yns0x/iutdle) · [démo](https://iutdle.yns.codes/) | Jeu façon Wordle pour la promo + bot Discord de rappels, en production sur un **VPS DigitalOcean** (Docker, Portainer, Nginx en reverse proxy + SSL) | JS · Python · Flask · SQLite · Docker |
+| 📈 [**Crypto Market Monitor**](https://github.com/yns0x/crypto-market-monitor) | Dashboard crypto temps réel avec repli Binance → Coinbase → Kraken, API REST et portefeuille fictif piloté par une stratégie quantitative · 40 tests | Python · aiohttp · WebSocket · Vercel |
+| 🕸️ [**Graphes de dépendances**](https://github.com/yns0x/sae-202-graphes-dependances) | SAÉ 2.02 : import PlantUML, graphe orienté, analyse d'impact · 48 tests JUnit | Java · JUnit |
+| 🎲 [**Discord Gacha Bot**](https://github.com/yns0x/discord-gacha-bot) | Économie virtuelle, inventaires, échanges, raids et duels sur ~25 tables SQLite | Python · discord.py · SQLite |
+| 🍯 [**Honeytoken Watchdog**](https://github.com/yns0x/honeytoken-watchdog) | Détection d'intrusion par fausses clés AWS servant d'appât, alertes Discord | Python · Flask |
+
+➡️ **Tous mes projets, classés et à jour : [yns0x.github.io](https://yns0x.github.io)** · Portfolio : [yns.codes](https://yns.codes)
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
 
@@ -114,19 +119,15 @@ hobbies: ["Jeux de stratégie en équipe", "Montage vidéo", "pop music"]
   <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=yns0x&layout=compact&theme=dark&bg_color=0D1117&border_color=53b14f&title_color=53b14f&text_color=c9d1d9" alt="Top Langs"/>
 </div>
 
-## 🏆 GitHub Trophies
-<div align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://trophygithubreadmelang.cybee.dpdns.org/?username=yns0x&theme=radical&no-frame=true&no-bg=true&margin-w=15" alt="yns0x trophies" />
-  </a>
-</div>
+<details>
+<summary><b>📈 Activité (streak, snake, WakaTime, Spotify)</b></summary>
 
-## 🔥 Coding Streak
+### 🔥 Coding Streak
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=yns0x&theme=dark&hide_border=true&background=0D1117&ring=53b14f&fire=53b14f&currStreakLabel=53b14f" alt="GitHub Streak" />
 </div>
 
-## 📈 Activité Snake
+### 🐍 Activité Snake
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yns0x/yns0x/output/github-contribution-grid-snake.svg?palette=github-dark&color_snake=#53b14f">
@@ -135,7 +136,7 @@ hobbies: ["Jeux de stratégie en équipe", "Montage vidéo", "pop music"]
   </picture>
 </div>
 
-## ⏱️ Activité de code (WakaTime)
+### ⏱️ Activité de code (WakaTime)
 <!--START_SECTION:waka-->
 
 ```rust
@@ -151,12 +152,14 @@ Other                      3 hrs 35 mins         >>>>---------------------   17.
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
 
-## 🎵 Now Playing on Spotify
+### 🎵 Now Playing on Spotify
 <div align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31h5ammiy6qusgkirk5ix6alb67y&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=true&bar_color=53b14f&bar_color_cover=true" alt="spotify-github-profile" />
   </a>
 </div>
+
+</details>
 
 ## 🎓 Formation & Certifications
 
@@ -183,5 +186,5 @@ Other                      3 hrs 35 mins         >>>>---------------------   17.
 </div>
 
 <div align="center">
-  <sub>🎯 Ouvert à une alternance Software Engineering / DevOps dès septembre 2026 — n'hésitez pas à me contacter !</sub>
+  <sub>🎯 Je recherche un stage Software Engineering / DevOps de 8 à 10 semaines (avril – juillet 2027) : n'hésitez pas à me contacter !</sub>
 </div>
